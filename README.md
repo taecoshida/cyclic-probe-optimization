@@ -40,8 +40,12 @@ Lean 4.37.0, Std only. Main verified declarations:
 - [oriented/lean/UnifiedR6.lean](oriented/lean/UnifiedR6.lean): Oriented.Stretch.optimalAll (fixed 99 pairs).
 - [bridge/FixedRaw.lean](bridge/FixedRaw.lean) and [bridge/FixedOptimal.lean](bridge/FixedOptimal.lean): arbitrary raw lags, including raw_margin_upper and raw_optimal99_all.
 
-Individual proof builds and audits are recorded in the included logs. No sorryAx or native-decide oracle in the final theorem audits. The convenience script combining modules into one clean run was prepared from verified separate builds and has not itself been run end-to-end. The fixed input and numerical certificates are kernel checked; Python is supporting evidence.
+Individual proof builds and audits are recorded in the included logs. No sorryAx or native-decide oracle in the final theorem audits. At the original publication, the convenience script combining modules into one clean run had not been run end-to-end by the project. A later AI-assisted review report described an end-to-end clean build and stated that the combined script passed (see below); raw logs have not been archived here. The fixed input and numerical certificates are kernel checked; Python is supporting evidence.
 
 Run: `python rebuild_period_all.py --lean /path/to/lean`. Separate scripts: generic/rebuild.py, margin/Build.ps1, oriented/build.ps1. Some kernel checks can take several minutes. See the subdirectory READMEs for scope of intermediate statements; the bridge files discharge the normalization restriction identified in the oriented README.
 
 The earlier independent [integer-distance graph research](https://github.com/taecoshida/mathematical-discoveries) is a different result and is not reproduced here.
+
+## Subsequent AI-assisted review (2026-12-17)
+
+The project coordinator received separate review reports from Grok and Claude. Claude reported clean Lean 4.37.0 compilation, independent checks that all 99 fixed pairs are triple-correlation collisions, and minimum probe counts 4, 3, 2, 2 for b=1–4; the reported 24-pair margin checks agreed for b=1–4. Grok found no obvious gap in the stated stabilization argument but did not rebuild Lean. These are reported AI-assisted checks, not human peer review, and raw scripts, logs and exact reviewed commit identifiers were not supplied. Claude could not inspect the cited Simon thesis itself, so the attribution of the fixed data still requires a source check. No novelty or general reconstruction conclusion follows.
