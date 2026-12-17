@@ -1,0 +1,21 @@
+import SharpRaw
+#print axioms PER.Generic.grid_avoid
+#print axioms PER.Generic.simultaneous_weights
+#print axioms PER.Generic.phase_weighted
+#print axioms PER.Generic.physical_weighted
+#print axioms PER.Generic.realize_of_weights
+#print axioms PER.Generic.template_to_probe_cover
+#print axioms PER.Generic.physical_supports
+#print axioms PER.Generic.probe_to_template_cover
+#print axioms PER.Generic.stabilization
+#print axioms PER.Generic.physical_eq_cyclic
+#print axioms PER.Generic.raw_eq_anchored
+#print axioms PER.Generic.raw_to_probe_cover
+#print axioms PER.Generic.probe_to_raw_cover
+#print axioms PER.Generic.raw_stabilization
+#print axioms PER.Generic.simplex_avoid
+#print axioms PER.Generic.simultaneous_weights_sharp_budget
+#print axioms PER.Generic.template_to_probe_cover_sharper
+#print axioms PER.Generic.stabilization_sharper
+#print axioms PER.Generic.raw_to_template_all_b
+#print axioms PER.Generic.raw_stabilization_sharper

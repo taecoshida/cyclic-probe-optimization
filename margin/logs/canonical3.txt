@@ -1,0 +1,2 @@
+'Simon.Stretch.Margin.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.canonical_decode' depends on axioms: [propext, Classical.choice, Quot.sound]

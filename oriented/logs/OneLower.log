@@ -1,0 +1,4 @@
+'Oriented.Stretch.noOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.lowerAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.upperBig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.optimalBig' depends on axioms: [propext, Classical.choice, Quot.sound]

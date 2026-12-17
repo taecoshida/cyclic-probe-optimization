@@ -1,0 +1,51 @@
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Grid: exit=0
+Weights: exit=0
+Phases: exit=0
+Physical: exit=0
+Cover: exit=0
+Lower: exit=0
+Bridge: exit=0
+Normalize: exit=0
+RawCover: exit=0
+FiniteTemplates: exit=0
+Simplex: exit=0
+'PER.Generic.simplex_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.simplex_positive_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpWeights: exit=0
+'PER.Generic.simultaneous_weights_sharp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpCover: exit=0
+'PER.Generic.realize_template_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.template_to_probe_cover_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpStabilization: exit=0
+'PER.Generic.stabilization_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpRaw: exit=0
+'PER.Generic.raw_to_template_all_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_stabilization_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+SharpMinimum: exit=0
+'PER.Generic.templateUniverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.templateUniverse_cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_minimum_stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_minimum_stabilizes_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit: exit=0
+'PER.Generic.grid_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.simultaneous_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.phase_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.physical_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.realize_of_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.template_to_probe_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.physical_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.probe_to_template_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.physical_eq_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_eq_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_to_probe_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.probe_to_raw_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.simplex_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.simultaneous_weights_sharp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.template_to_probe_cover_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.stabilization_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_to_template_all_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_stabilization_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALL MODULES PASSED

@@ -1,0 +1,4 @@
+'Oriented.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.optimal99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.triplesSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.not_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]

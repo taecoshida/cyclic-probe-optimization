@@ -1,0 +1,2 @@
+'Simon.Stretch.Margin.dataOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.lookupOK' depends on axioms: [propext, Classical.choice, Quot.sound]

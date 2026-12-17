@@ -1,0 +1,2 @@
+'Simon.Stretch.phase_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.existsSorted' depends on axioms: [propext, Classical.choice, Quot.sound]

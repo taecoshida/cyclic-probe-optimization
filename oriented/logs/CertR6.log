@@ -1,0 +1,3 @@
+'Oriented.Stretch.templateOK6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.noOne6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.optimalBig6' depends on axioms: [propext, Classical.choice, Quot.sound]

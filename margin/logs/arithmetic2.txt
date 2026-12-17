@@ -1,0 +1,6 @@
+'Simon.Stretch.Margin.pairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.signedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.omitA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.omitC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.omitD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.Margin.omitE' depends on axioms: [propext, Classical.choice, Quot.sound]

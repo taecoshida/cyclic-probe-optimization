@@ -1,0 +1,5 @@
+'Oriented.listCheck' does not depend on any axioms
+'Oriented.legalInputs' depends on axioms: [propext, Classical.choice]
+'Oriented.upperCheck' depends on axioms: [propext, Classical.choice]
+'Oriented.sixCheck' depends on axioms: [propext, Classical.choice]
+'Oriented.lowerCheck' depends on axioms: [propext, Classical.choice]

@@ -1,0 +1,2 @@
+'Oriented.Stretch.allSlices2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.optimal2Final' depends on axioms: [propext, Classical.choice, Quot.sound]

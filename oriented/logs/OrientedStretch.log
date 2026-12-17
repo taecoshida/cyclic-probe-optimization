@@ -1,0 +1,5 @@
+'Oriented.Stretch.pA_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.pB_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.safe_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oriented.Stretch.allSafe' depends on axioms: [propext, Classical.choice]
+'Oriented.Stretch.two_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

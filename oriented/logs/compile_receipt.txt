@@ -1,0 +1,6 @@
+Lean 4.37.0 / Std. Actual compile invocations: lean -DwarningAsError=true -o MODULE.olean MODULE.lean. All four b=2 certificate subprocesses reported exit 0:
+TwoCert0 exit 0
+TwoCert1 exit 0
+TwoCert2 exit 0
+TwoCert3 exit 0
+Final integrated theorem: Oriented.Stretch.optimalAll, UnifiedR6.lean, exit 0, audited [propext, Classical.choice, Quot.sound].

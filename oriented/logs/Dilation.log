@@ -1,0 +1,5 @@
+'Simon.Stretch.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.table' depends on axioms: [propext, Classical.choice]
+'Simon.Stretch.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Simon.Stretch.one_probe' depends on axioms: [propext, Classical.choice, Quot.sound]

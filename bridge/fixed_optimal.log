@@ -1,0 +1,3 @@
+'PER.Generic.raw_to_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.oriented_to_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PER.Generic.raw_optimal99_all' depends on axioms: [propext, Classical.choice, Quot.sound]

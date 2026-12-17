@@ -1,0 +1,9 @@
+{
+  "cases": 1440,
+  "covered_pair_template_incidences": 3465,
+  "composition_points_tried": 1465,
+  "max_tries": 8,
+  "mismatches": 0,
+  "seed": 20261217,
+  "bound": "b=P+h"
+}
